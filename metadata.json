@@ -1,0 +1,6 @@
+{
+  "name": "MymchT",
+  "description": "An AI-powered communication assistant that helps you express yourself perfectly on WhatsApp, Instagram, Telegram, SMS, or Email.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
